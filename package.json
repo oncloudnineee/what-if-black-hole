@@ -1,0 +1,26 @@
+{
+  "name": "what-if-black-hole",
+  "version": "1.0.0",
+  "description": "Viral 9:16 'What If a black hole approached Earth?' short, built with Remotion + ElevenLabs",
+  "private": true,
+  "scripts": {
+    "audio": "node generate-audio.js",
+    "dev": "remotion studio",
+    "render": "remotion render WhatIfVideo out/what-if-final.mp4",
+    "build": "remotion bundle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.528",
+    "@remotion/google-fonts": "4.0.528",
+    "@remotion/media": "4.0.528",
+    "@remotion/media-utils": "4.0.528",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.528"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

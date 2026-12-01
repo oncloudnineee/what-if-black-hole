@@ -1,0 +1,116 @@
+{
+  "title": "What if a black hole approached Earth?",
+  "model": "eleven_multilingual_v2",
+  "voices": {
+    "narrator": {
+      "label": "NARRATOR",
+      "voiceId": "nPczCjzI2devNBz1zQrb",
+      "settings": {"stability": 0.35, "similarity_boost": 0.8, "style": 0.55, "use_speaker_boost": true, "speed": 1.08}
+    },
+    "citizen": {
+      "label": "STEVE",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "settings": {"stability": 0.22, "similarity_boost": 0.75, "style": 0.9, "use_speaker_boost": true, "speed": 1.12}
+    },
+    "anchor": {
+      "label": "BREAKING",
+      "voiceId": "onwK4e9ZLuTAKqWW03F9",
+      "settings": {"stability": 0.6, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": true, "speed": 1.06}
+    }
+  },
+  "sfx": {
+    "whoosh": {"prompt": "fast cinematic whoosh swipe transition, short and punchy, airy", "duration": 0.8},
+    "explosion": {"prompt": "massive deep cinematic explosion with heavy rumble and falling debris", "duration": 2.5},
+    "alarm": {"prompt": "loud urgent emergency siren alarm blaring, red alert klaxon", "duration": 2.0},
+    "impact": {"prompt": "deep cinematic sub bass boom impact hit, trailer style", "duration": 1.5},
+    "stretch": {"prompt": "comedic cartoon rubber stretching sound, long squeaky stretch then boing", "duration": 1.4},
+    "drone": {"prompt": "dark ominous outer space ambient drone, low rumbling tension, seamless loop, no melody", "duration": 20}
+  },
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "env": "livingRoomHook",
+      "lines": [
+        {"id": "s01_a", "speaker": "narrator", "text": "A *black* *hole* just *entered* our solar system."},
+        {"id": "s01_b", "speaker": "citizen", "text": "Wait... *WHAT?!*"}
+      ],
+      "sfx": [{"name": "alarm", "atLine": 1, "volume": 0.45, "shake": 12}]
+    },
+    {
+      "id": "s02_news",
+      "env": "newsBlackHole",
+      "lines": [
+        {"id": "s02_a", "speaker": "anchor", "text": "*Breaking* *news:* a black hole is heading *straight* for *Earth.*"}
+      ],
+      "sfx": [{"name": "impact", "at": 0.1, "volume": 0.6, "shake": 8}]
+    },
+    {
+      "id": "s03_space",
+      "env": "spaceReveal",
+      "lines": [
+        {"id": "s03_a", "speaker": "narrator", "text": "You can't *see* it. It *eats* *light.* But the *stars* around it *bend.*"}
+      ],
+      "sfx": []
+    },
+    {
+      "id": "s04_tides",
+      "env": "beachTides",
+      "lines": [
+        {"id": "s04_a", "speaker": "narrator", "text": "First, the *oceans* *rise* toward it."},
+        {"id": "s04_b", "speaker": "citizen", "text": "My *BEACH* *HOUSE!*"}
+      ],
+      "sfx": [{"name": "impact", "atLine": 1, "volume": 0.5, "shake": 10}]
+    },
+    {
+      "id": "s05_moon",
+      "env": "moonHeist",
+      "lines": [
+        {"id": "s05_a", "speaker": "anchor", "text": "The *Moon* has been *ripped* out of *orbit.*"},
+        {"id": "s05_b", "speaker": "citizen", "text": "We *LOST* the *MOON?!*"}
+      ],
+      "sfx": [{"name": "whoosh", "atLine": 0, "offset": 0.6, "volume": 0.5, "shake": 0}]
+    },
+    {
+      "id": "s06_city",
+      "env": "cityCollapse",
+      "minSeconds": 2.8,
+      "lines": [
+        {"id": "s06_a", "speaker": "narrator", "text": "Then the *ground* *splits* *open.*"}
+      ],
+      "sfx": [{"name": "explosion", "at": 0.9, "volume": 0.85, "shake": 30}]
+    },
+    {
+      "id": "s07_tidal",
+      "env": "newsTidal",
+      "lines": [
+        {"id": "s07_a", "speaker": "anchor", "text": "*Tidal* *forces* are now *stretching* everything on Earth."}
+      ],
+      "sfx": [{"name": "alarm", "at": 0.0, "volume": 0.25, "shake": 6}]
+    },
+    {
+      "id": "s08_spaghetti",
+      "env": "spaghetti",
+      "lines": [
+        {"id": "s08_a", "speaker": "citizen", "text": "I'm turning into *SPAGHETTI!*"},
+        {"id": "s08_b", "speaker": "narrator", "text": "Scientists *literally* call it *spaghettification.*"}
+      ],
+      "sfx": [{"name": "stretch", "at": 0.0, "volume": 0.7, "shake": 6}]
+    },
+    {
+      "id": "s09_climax",
+      "env": "frozenEdge",
+      "lines": [
+        {"id": "s09_a", "speaker": "narrator", "text": "From far away, nobody *ever* sees us *fall.* Time just... *stops.*"}
+      ],
+      "sfx": [{"name": "impact", "at": 0.0, "volume": 0.9, "shake": 22}]
+    },
+    {
+      "id": "s10_loop",
+      "env": "livingRoomLoop",
+      "lines": [
+        {"id": "s10_a", "speaker": "narrator", "text": "So somewhere out there, we're *frozen* on that *couch,* hearing..."}
+      ],
+      "sfx": []
+    }
+  ]
+}

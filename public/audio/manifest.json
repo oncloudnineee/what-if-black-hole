@@ -1,0 +1,738 @@
+{
+  "generatedAt": "2026-11-11T00:58:25.932Z",
+  "fps": 30,
+  "lines": {
+    "s01_a": {
+      "file": "audio/s01_a.mp3",
+      "speaker": "narrator",
+      "text": "A *black* *hole* just *entered* our solar system.",
+      "duration": 2.403,
+      "words": [
+        {
+          "text": "A",
+          "start": 0,
+          "end": 0.104,
+          "highlight": false
+        },
+        {
+          "text": "black",
+          "start": 0.174,
+          "end": 0.476,
+          "highlight": true
+        },
+        {
+          "text": "hole",
+          "start": 0.534,
+          "end": 0.743,
+          "highlight": true
+        },
+        {
+          "text": "just",
+          "start": 0.789,
+          "end": 0.952,
+          "highlight": false
+        },
+        {
+          "text": "entered",
+          "start": 0.998,
+          "end": 1.254,
+          "highlight": true
+        },
+        {
+          "text": "our",
+          "start": 1.289,
+          "end": 1.382,
+          "highlight": false
+        },
+        {
+          "text": "solar",
+          "start": 1.44,
+          "end": 1.695,
+          "highlight": false
+        },
+        {
+          "text": "system.",
+          "start": 1.73,
+          "end": 2.368,
+          "highlight": false
+        }
+      ]
+    },
+    "s01_b": {
+      "file": "audio/s01_b.mp3",
+      "speaker": "citizen",
+      "text": "Wait... *WHAT?!*",
+      "duration": 1.515,
+      "words": [
+        {
+          "text": "Wait...",
+          "start": 0,
+          "end": 0.383,
+          "highlight": false
+        },
+        {
+          "text": "WHAT?!",
+          "start": 0.917,
+          "end": 1.486,
+          "highlight": true
+        }
+      ]
+    },
+    "s02_a": {
+      "file": "audio/s02_a.mp3",
+      "speaker": "anchor",
+      "text": "*Breaking* *news:* a black hole is heading *straight* for *Earth.*",
+      "duration": 4.127,
+      "words": [
+        {
+          "text": "Breaking",
+          "start": 0,
+          "end": 0.418,
+          "highlight": true
+        },
+        {
+          "text": "news:",
+          "start": 0.488,
+          "end": 1.01,
+          "highlight": true
+        },
+        {
+          "text": "a",
+          "start": 1.312,
+          "end": 1.393,
+          "highlight": false
+        },
+        {
+          "text": "black",
+          "start": 1.474,
+          "end": 1.741,
+          "highlight": false
+        },
+        {
+          "text": "hole",
+          "start": 1.8,
+          "end": 2.218,
+          "highlight": false
+        },
+        {
+          "text": "is",
+          "start": 2.299,
+          "end": 2.438,
+          "highlight": false
+        },
+        {
+          "text": "heading",
+          "start": 2.508,
+          "end": 2.74,
+          "highlight": false
+        },
+        {
+          "text": "straight",
+          "start": 2.821,
+          "end": 3.158,
+          "highlight": true
+        },
+        {
+          "text": "for",
+          "start": 3.193,
+          "end": 3.309,
+          "highlight": false
+        },
+        {
+          "text": "Earth.",
+          "start": 3.39,
+          "end": 4.087,
+          "highlight": true
+        }
+      ]
+    },
+    "s03_a": {
+      "file": "audio/s03_a.mp3",
+      "speaker": "narrator",
+      "text": "You can't *see* it. It *eats* *light.* But the *stars* around it *bend.*",
+      "duration": 3.84,
+      "words": [
+        {
+          "text": "You",
+          "start": 0,
+          "end": 0.163,
+          "highlight": false
+        },
+        {
+          "text": "can't",
+          "start": 0.221,
+          "end": 0.43,
+          "highlight": false
+        },
+        {
+          "text": "see",
+          "start": 0.476,
+          "end": 0.639,
+          "highlight": true
+        },
+        {
+          "text": "it.",
+          "start": 0.673,
+          "end": 0.848,
+          "highlight": false
+        },
+        {
+          "text": "It",
+          "start": 1.103,
+          "end": 1.231,
+          "highlight": false
+        },
+        {
+          "text": "eats",
+          "start": 1.277,
+          "end": 1.451,
+          "highlight": true
+        },
+        {
+          "text": "light.",
+          "start": 1.521,
+          "end": 1.846,
+          "highlight": true
+        },
+        {
+          "text": "But",
+          "start": 2.206,
+          "end": 2.368,
+          "highlight": false
+        },
+        {
+          "text": "the",
+          "start": 2.392,
+          "end": 2.461,
+          "highlight": false
+        },
+        {
+          "text": "stars",
+          "start": 2.496,
+          "end": 2.752,
+          "highlight": true
+        },
+        {
+          "text": "around",
+          "start": 2.798,
+          "end": 3.042,
+          "highlight": false
+        },
+        {
+          "text": "it",
+          "start": 3.088,
+          "end": 3.158,
+          "highlight": false
+        },
+        {
+          "text": "bend.",
+          "start": 3.228,
+          "end": 3.808,
+          "highlight": true
+        }
+      ]
+    },
+    "s04_a": {
+      "file": "audio/s04_a.mp3",
+      "speaker": "narrator",
+      "text": "First, the *oceans* *rise* toward it.",
+      "duration": 1.907,
+      "words": [
+        {
+          "text": "First,",
+          "start": 0,
+          "end": 0.372,
+          "highlight": false
+        },
+        {
+          "text": "the",
+          "start": 0.395,
+          "end": 0.488,
+          "highlight": false
+        },
+        {
+          "text": "oceans",
+          "start": 0.557,
+          "end": 0.882,
+          "highlight": true
+        },
+        {
+          "text": "rise",
+          "start": 0.94,
+          "end": 1.161,
+          "highlight": true
+        },
+        {
+          "text": "toward",
+          "start": 1.196,
+          "end": 1.428,
+          "highlight": false
+        },
+        {
+          "text": "it.",
+          "start": 1.451,
+          "end": 1.858,
+          "highlight": false
+        }
+      ]
+    },
+    "s04_b": {
+      "file": "audio/s04_b.mp3",
+      "speaker": "citizen",
+      "text": "My *BEACH* *HOUSE!*",
+      "duration": 1.254,
+      "words": [
+        {
+          "text": "My",
+          "start": 0,
+          "end": 0.197,
+          "highlight": false
+        },
+        {
+          "text": "BEACH",
+          "start": 0.244,
+          "end": 0.534,
+          "highlight": true
+        },
+        {
+          "text": "HOUSE!",
+          "start": 0.569,
+          "end": 1.207,
+          "highlight": true
+        }
+      ]
+    },
+    "s05_a": {
+      "file": "audio/s05_a.mp3",
+      "speaker": "anchor",
+      "text": "The *Moon* has been *ripped* out of *orbit.*",
+      "duration": 2.22,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.151,
+          "highlight": false
+        },
+        {
+          "text": "Moon",
+          "start": 0.197,
+          "end": 0.488,
+          "highlight": true
+        },
+        {
+          "text": "has",
+          "start": 0.557,
+          "end": 0.662,
+          "highlight": false
+        },
+        {
+          "text": "been",
+          "start": 0.72,
+          "end": 0.894,
+          "highlight": false
+        },
+        {
+          "text": "ripped",
+          "start": 0.964,
+          "end": 1.231,
+          "highlight": true
+        },
+        {
+          "text": "out",
+          "start": 1.277,
+          "end": 1.405,
+          "highlight": false
+        },
+        {
+          "text": "of",
+          "start": 1.451,
+          "end": 1.498,
+          "highlight": false
+        },
+        {
+          "text": "orbit.",
+          "start": 1.556,
+          "end": 2.183,
+          "highlight": true
+        }
+      ]
+    },
+    "s05_b": {
+      "file": "audio/s05_b.mp3",
+      "speaker": "citizen",
+      "text": "We *LOST* the *MOON?!*",
+      "duration": 1.254,
+      "words": [
+        {
+          "text": "We",
+          "start": 0,
+          "end": 0.151,
+          "highlight": false
+        },
+        {
+          "text": "LOST",
+          "start": 0.209,
+          "end": 0.464,
+          "highlight": true
+        },
+        {
+          "text": "the",
+          "start": 0.499,
+          "end": 0.58,
+          "highlight": false
+        },
+        {
+          "text": "MOON?!",
+          "start": 0.627,
+          "end": 1.207,
+          "highlight": true
+        }
+      ]
+    },
+    "s06_a": {
+      "file": "audio/s06_a.mp3",
+      "speaker": "narrator",
+      "text": "Then the *ground* *splits* *open.*",
+      "duration": 1.567,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0,
+          "end": 0.197,
+          "highlight": false
+        },
+        {
+          "text": "the",
+          "start": 0.232,
+          "end": 0.302,
+          "highlight": false
+        },
+        {
+          "text": "ground",
+          "start": 0.348,
+          "end": 0.604,
+          "highlight": true
+        },
+        {
+          "text": "splits",
+          "start": 0.65,
+          "end": 0.94,
+          "highlight": true
+        },
+        {
+          "text": "open.",
+          "start": 0.987,
+          "end": 1.533,
+          "highlight": true
+        }
+      ]
+    },
+    "s07_a": {
+      "file": "audio/s07_a.mp3",
+      "speaker": "anchor",
+      "text": "*Tidal* *forces* are now *stretching* everything on Earth.",
+      "duration": 3.709,
+      "words": [
+        {
+          "text": "Tidal",
+          "start": 0,
+          "end": 0.383,
+          "highlight": true
+        },
+        {
+          "text": "forces",
+          "start": 0.441,
+          "end": 0.859,
+          "highlight": true
+        },
+        {
+          "text": "are",
+          "start": 1.057,
+          "end": 1.231,
+          "highlight": false
+        },
+        {
+          "text": "now",
+          "start": 1.265,
+          "end": 1.382,
+          "highlight": false
+        },
+        {
+          "text": "stretching",
+          "start": 1.451,
+          "end": 1.858,
+          "highlight": true
+        },
+        {
+          "text": "everything",
+          "start": 1.997,
+          "end": 2.508,
+          "highlight": false
+        },
+        {
+          "text": "on",
+          "start": 2.647,
+          "end": 2.81,
+          "highlight": false
+        },
+        {
+          "text": "Earth.",
+          "start": 2.926,
+          "end": 3.669,
+          "highlight": false
+        }
+      ]
+    },
+    "s08_a": {
+      "file": "audio/s08_a.mp3",
+      "speaker": "citizen",
+      "text": "I'm turning into *SPAGHETTI!*",
+      "duration": 1.489,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 0,
+          "end": 0.186,
+          "highlight": false
+        },
+        {
+          "text": "turning",
+          "start": 0.232,
+          "end": 0.488,
+          "highlight": false
+        },
+        {
+          "text": "into",
+          "start": 0.522,
+          "end": 0.65,
+          "highlight": false
+        },
+        {
+          "text": "SPAGHETTI!",
+          "start": 0.697,
+          "end": 1.44,
+          "highlight": true
+        }
+      ]
+    },
+    "s08_b": {
+      "file": "audio/s08_b.mp3",
+      "speaker": "narrator",
+      "text": "Scientists *literally* call it *spaghettification.*",
+      "duration": 2.952,
+      "words": [
+        {
+          "text": "Scientists",
+          "start": 0,
+          "end": 0.569,
+          "highlight": false
+        },
+        {
+          "text": "literally",
+          "start": 0.627,
+          "end": 1.033,
+          "highlight": true
+        },
+        {
+          "text": "call",
+          "start": 1.08,
+          "end": 1.265,
+          "highlight": false
+        },
+        {
+          "text": "it",
+          "start": 1.335,
+          "end": 1.428,
+          "highlight": false
+        },
+        {
+          "text": "spaghettification.",
+          "start": 1.591,
+          "end": 2.926,
+          "highlight": true
+        }
+      ]
+    },
+    "s09_a": {
+      "file": "audio/s09_a.mp3",
+      "speaker": "narrator",
+      "text": "From far away, nobody *ever* sees us *fall.* Time just... *stops.*",
+      "duration": 4.127,
+      "words": [
+        {
+          "text": "From",
+          "start": 0,
+          "end": 0.221,
+          "highlight": false
+        },
+        {
+          "text": "far",
+          "start": 0.29,
+          "end": 0.464,
+          "highlight": false
+        },
+        {
+          "text": "away,",
+          "start": 0.511,
+          "end": 0.755,
+          "highlight": false
+        },
+        {
+          "text": "nobody",
+          "start": 0.789,
+          "end": 1.022,
+          "highlight": false
+        },
+        {
+          "text": "ever",
+          "start": 1.08,
+          "end": 1.207,
+          "highlight": true
+        },
+        {
+          "text": "sees",
+          "start": 1.254,
+          "end": 1.44,
+          "highlight": false
+        },
+        {
+          "text": "us",
+          "start": 1.486,
+          "end": 1.556,
+          "highlight": false
+        },
+        {
+          "text": "fall.",
+          "start": 1.602,
+          "end": 1.95,
+          "highlight": true
+        },
+        {
+          "text": "Time",
+          "start": 2.113,
+          "end": 2.38,
+          "highlight": false
+        },
+        {
+          "text": "just...",
+          "start": 2.426,
+          "end": 2.833,
+          "highlight": false
+        },
+        {
+          "text": "stops.",
+          "start": 3.309,
+          "end": 4.087,
+          "highlight": true
+        }
+      ]
+    },
+    "s10_a": {
+      "file": "audio/s10_a.mp3",
+      "speaker": "narrator",
+      "text": "So somewhere out there, we're *frozen* on that *couch,* hearing...",
+      "duration": 3.344,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.174,
+          "highlight": false
+        },
+        {
+          "text": "somewhere",
+          "start": 0.244,
+          "end": 0.58,
+          "highlight": false
+        },
+        {
+          "text": "out",
+          "start": 0.615,
+          "end": 0.755,
+          "highlight": false
+        },
+        {
+          "text": "there,",
+          "start": 0.789,
+          "end": 1.149,
+          "highlight": false
+        },
+        {
+          "text": "we're",
+          "start": 1.254,
+          "end": 1.463,
+          "highlight": false
+        },
+        {
+          "text": "frozen",
+          "start": 1.509,
+          "end": 1.846,
+          "highlight": true
+        },
+        {
+          "text": "on",
+          "start": 1.892,
+          "end": 1.95,
+          "highlight": false
+        },
+        {
+          "text": "that",
+          "start": 1.985,
+          "end": 2.101,
+          "highlight": false
+        },
+        {
+          "text": "couch,",
+          "start": 2.159,
+          "end": 2.554,
+          "highlight": true
+        },
+        {
+          "text": "hearing...",
+          "start": 2.589,
+          "end": 3.297,
+          "highlight": false
+        }
+      ]
+    }
+  },
+  "sfx": {
+    "whoosh": {
+      "file": "audio/whoosh.mp3",
+      "prompt": "fast cinematic whoosh swipe transition, short and punchy, airy",
+      "requested": 0.8,
+      "duration": 0.836
+    },
+    "explosion": {
+      "file": "audio/explosion.mp3",
+      "prompt": "massive deep cinematic explosion with heavy rumble and falling debris",
+      "requested": 2.5,
+      "duration": 2.508
+    },
+    "alarm": {
+      "file": "audio/alarm.mp3",
+      "prompt": "loud urgent emergency siren alarm blaring, red alert klaxon",
+      "requested": 2,
+      "duration": 2.038
+    },
+    "impact": {
+      "file": "audio/impact.mp3",
+      "prompt": "deep cinematic sub bass boom impact hit, trailer style",
+      "requested": 1.5,
+      "duration": 1.515
+    },
+    "stretch": {
+      "file": "audio/stretch.mp3",
+      "prompt": "comedic cartoon rubber stretching sound, long squeaky stretch then boing",
+      "requested": 1.4,
+      "duration": 1.411
+    },
+    "drone": {
+      "file": "audio/drone.mp3",
+      "prompt": "dark ominous outer space ambient drone, low rumbling tension, seamless loop, no melody",
+      "requested": 20,
+      "duration": 20.036
+    }
+  }
+}

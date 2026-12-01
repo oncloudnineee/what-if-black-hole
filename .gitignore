@@ -1,0 +1,6 @@
+node_modules
+out
+.env
+.claude/
+# Generated with your own ElevenLabs key by: npm run audio
+public/audio/*.mp3
